@@ -312,6 +312,19 @@
             }
         },
         {
+                "type": "Feature",
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        22.7458, 69.66666666666667
+                    ]
+                },
+                "properties": {
+                    "name": "OSLAT",
+                    "icao": "EFRO"
+                }
+        },
+        {
             "type": "Feature",
             "geometry": {
                 "type": "Point",
@@ -1149,7 +1162,7 @@
                 ]
             },
             "properties": {
-                "name": "SKG",
+                "name": "KAGEZ",
                 "icao": "ENTC",
                 "type": "hold"
             }
@@ -1191,32 +1204,6 @@
             },
             "properties": {
                 "name": "INBOB",
-                "icao": "EFRO"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    25.1647222222222, 68.8027777777778
-                ]
-            },
-            "properties": {
-                "name": "UVMOK",
-                "icao": "EFRO"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    22.55361111, 69.85722222
-                ]
-            },
-            "properties": {
-                "name": "PEPEX",
                 "icao": "EFRO"
             }
         },
@@ -1273,18 +1260,17 @@
             }
         },
         {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    21.7961111111111,
-                    69.1725
-                ]
-            },
-            "properties": {
-                "name": "GAPRO",
-                "icao": "ENTC"
-            }
+                "type": "Feature",
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        23.371816666666668, 69.97758055555556
+                    ]
+                },
+                "properties": {
+                    "name": "LOTWA",
+                    "icao": "ESNQ"
+                }
         }
     ]
 }

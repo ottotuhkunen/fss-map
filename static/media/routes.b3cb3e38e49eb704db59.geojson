@@ -139,7 +139,7 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [23.315, 68.6661111111111],
+          [22.7458, 69.66666666666667],
           [24.3497222222222, 68.1105555555556],
           [24.8383333333333, 67.6133333333333],
           [25.3344444444444, 67.2905555555556],
@@ -316,14 +316,14 @@
         "icao": "efro",
         "color": "#ff4000",
         "type": "ad_connect",
-        "info": "Traffic from ENTC to EFRO shall be routed ERPUG DCT GOMAV DCT EXUTI DCT GITEV DCT TUGPU DCT OSLIT."
+        "info": "Traffic from ENTC to EFRO shall be routed ERPUG DCT OSLAT DCT EXUTI DCT GITEV DCT TUGPU DCT OSLIT."
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [18.91777777777778, 69.68472222222222],
           [21.503133333333332, 69.87166111111111],
-          [23.315, 68.6661111111111]
+          [22.7458, 69.66666666666667]
         ]
       }
     },
@@ -333,14 +333,14 @@
         "icao": "esnq",
         "color": "#00bfff",
         "type": "ad_connect",
-        "info": "Traffic to from ENTC to ESNQ shall be routed MOKAX DCT POBEL DCT LAPLA.\n\nTraffic shall be cleared by ENBD-E to FL190, or RFL if lower. Full Release to ESOS during transfer."
+        "info": "Traffic to from ENTC to ESNQ shall be routed MOKAX DCT RIXEM DCT LAPLA.\n\nTraffic shall be cleared by ENBD-E to FL190, or RFL if lower. Full Release to ESOS during transfer."
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [18.91777777777778, 69.68472222222222],
           [19.92472222222222, 69.07472222222223],
-          [19.09861111111111, 68.49138888888888],
+          [20.32472222222222, 68.79111111111111],
           [20.16777777777778, 68.03383333333334]
         ]
       }
@@ -387,13 +387,13 @@
         "icao": "entc",
         "color": "#00ff40",
         "type": "ad_connect",
-        "info": "Traffic from ESNQ to ENTC shall be routed RIXEM DCT MANKI."
+        "info": "Traffic from ESNQ to ENTC shall be routed POBEL DCT MANKI."
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [20.335555555555556, 67.82138888888889],
-          [20.32472222222222, 68.79111111111111],
+          [19.09861111111111, 68.49138888888888],
           [19.755555555555556, 68.95000000000002]
         ]
       }
@@ -411,7 +411,7 @@
         "coordinates": [
           [25.0180555555556, 66.7083333333333],
           [24.3783333333333, 67.3802777777778],
-          [21.7961111111111, 69.1725],
+          [23.315, 68.6661111111111],
           [20.98027777777778, 69.75010555555556]
         ]
       }
@@ -421,14 +421,13 @@
       "properties": {
         "icao": "entc",
         "color": "#00ff40",
-        "type": "ad_connect",
+        "type": "arr_connect",
         "info": "Traffic from Finland to ENTC via/east of point UVMOK"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [25.1647222222222, 68.8027777777778],
-          [22.55361111, 69.85722222],
+          [23.371816666666668, 69.97758055555556],
           [21.1483111, 70.0819611],
           [20.6269444444444, 69.9918888888889]
         ]

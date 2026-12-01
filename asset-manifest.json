@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/static/css/main.7cc27230.css",
-    "main.js": "/static/js/main.c5e3d46e.js",
-    "static/js/879.84c12d70.chunk.js": "/static/js/879.84c12d70.chunk.js",
+    "main.css": "/static/css/main.c67a8b43.css",
+    "main.js": "/static/js/main.37d7d86f.js",
+    "static/js/879.9bb91f2f.chunk.js": "/static/js/879.9bb91f2f.chunk.js",
     "static/js/453.e68c3e44.chunk.js": "/static/js/453.e68c3e44.chunk.js",
     "static/media/norway.geojson": "/static/media/norway.1f57d28edbea761231f5.geojson",
     "static/media/sweden.geojson": "/static/media/sweden.cb5a851dfec6cb12c198.geojson",
@@ -12,13 +12,13 @@
     "static/media/routes.geojson": "/static/media/routes.b3cb3e38e49eb704db59.geojson",
     "static/media/tmaFSS.geojson": "/static/media/tmaFSS.1f13424b6471954b9016.geojson",
     "index.html": "/index.html",
-    "main.7cc27230.css.map": "/static/css/main.7cc27230.css.map",
-    "main.c5e3d46e.js.map": "/static/js/main.c5e3d46e.js.map",
-    "879.84c12d70.chunk.js.map": "/static/js/879.84c12d70.chunk.js.map",
+    "main.c67a8b43.css.map": "/static/css/main.c67a8b43.css.map",
+    "main.37d7d86f.js.map": "/static/js/main.37d7d86f.js.map",
+    "879.9bb91f2f.chunk.js.map": "/static/js/879.9bb91f2f.chunk.js.map",
     "453.e68c3e44.chunk.js.map": "/static/js/453.e68c3e44.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.7cc27230.css",
-    "static/js/main.c5e3d46e.js"
+    "static/css/main.c67a8b43.css",
+    "static/js/main.37d7d86f.js"
   ]
 }
